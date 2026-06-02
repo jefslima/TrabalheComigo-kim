@@ -1,8 +1,8 @@
 services:
-  landing-participe:
+  landing-kim:
     build: .
-    image: landing-participe:latest
-    container_name: landing-participe
+    image: landing-kim:latest
+    container_name: landing-kim
     restart: unless-stopped
     ports:
       # host:container  -> acesse em http://SEU_IP:8080
