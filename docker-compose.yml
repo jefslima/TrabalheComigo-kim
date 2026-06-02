@@ -1,0 +1,9 @@
+services:
+  landing-participe:
+    build: .
+    image: landing-participe:latest
+    container_name: landing-participe
+    restart: unless-stopped
+    ports:
+      # host:container  -> acesse em http://SEU_IP:8080
+      - "8080:80"

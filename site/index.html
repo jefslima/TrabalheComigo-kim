@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Participe da Pré-Campanha · Kim Kataguiri</title>
+  <meta name="description" content="Estou preparando o passo mais importante da minha trajetória. Cadastre o seu e-mail e endereço e entre para o movimento comigo desde o primeiro dia." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============================ HEADER ============================ -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#topo" class="brand" aria-label="Kim Kataguiri">
+        <img src="logo-kim.png" alt="Kim Kataguiri" class="brand-kim" />
+        <span class="brand-chip logo-chip">
+          <img src="logo-missao.png" alt="Partido Missão" />
+        </span>
+      </a>
+      <a href="#cadastro" class="btn btn-gold btn-header">Quero participar</a>
+    </div>
+  </header>
+
+  <!-- ============================ HERO + FORMULÁRIO ============================ -->
+  <section class="lead-hero" id="topo">
+    <div class="hero-bg"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-grain"></div>
+
+    <div class="container">
+      <div class="lead-grid">
+
+        <!-- Imagem principal -->
+        <div class="lead-copy">
+          <h1 class="lead-hero-art">
+            <img src="kimcas.png" alt="Faça parte do futuro com Kim Kataguiri" />
+          </h1>
+          <p class="lead-sub">
+            Estou preparando o passo mais importante da minha trajetória e quero
+            você comigo desde o primeiro dia. Para começar, é só preencher o
+            formulário com o seu e-mail e o seu endereço.
+          </p>
+        </div>
+
+        <!-- Formulário -->
+        <div class="lead-form-card" id="cadastro">
+          <div class="form-head">
+            <h2 class="form-title">Quero participar</h2>
+            <p class="form-sub">Preencha todos os campos para confirmar seu apoio.</p>
+          </div>
+
+          <form id="signup-form" class="signup-form" novalidate>
+            <div class="field">
+              <label for="email">E-mail <span class="req">*</span></label>
+              <input type="email" id="email" name="email" placeholder="voce@email.com.br" autocomplete="email" required />
+              <span class="error" data-error-for="email"></span>
+            </div>
+
+            <div class="optional-divider"><span>Seu endereço</span></div>
+
+            <div class="field field-cep">
+              <label for="cep">CEP <span class="req">*</span></label>
+              <input type="text" id="cep" name="cep" placeholder="00000-000" inputmode="numeric" autocomplete="postal-code" maxlength="9" required />
+              <span class="cep-status" id="cep-status"></span>
+              <span class="error" data-error-for="cep"></span>
+              <a href="https://buscacepinter.correios.com.br/app/endereco/index.php" target="_blank" rel="noopener noreferrer" class="cep-help">Não sei o meu CEP</a>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="uf">UF <span class="req">*</span></label>
+                <select id="uf" name="uf" required>
+                  <option value="" disabled selected>UF</option>
+                  <option value="AC">AC</option>
+                  <option value="AL">AL</option>
+                  <option value="AP">AP</option>
+                  <option value="AM">AM</option>
+                  <option value="BA">BA</option>
+                  <option value="CE">CE</option>
+                  <option value="DF">DF</option>
+                  <option value="ES">ES</option>
+                  <option value="GO">GO</option>
+                  <option value="MA">MA</option>
+                  <option value="MT">MT</option>
+                  <option value="MS">MS</option>
+                  <option value="MG">MG</option>
+                  <option value="PA">PA</option>
+                  <option value="PB">PB</option>
+                  <option value="PR">PR</option>
+                  <option value="PE">PE</option>
+                  <option value="PI">PI</option>
+                  <option value="RJ">RJ</option>
+                  <option value="RN">RN</option>
+                  <option value="RS">RS</option>
+                  <option value="RO">RO</option>
+                  <option value="RR">RR</option>
+                  <option value="SC">SC</option>
+                  <option value="SP">SP</option>
+                  <option value="SE">SE</option>
+                  <option value="TO">TO</option>
+                </select>
+                <span class="error" data-error-for="uf"></span>
+              </div>
+              <div class="field">
+                <label for="cidade">Cidade <span class="req">*</span></label>
+                <input type="text" id="cidade" name="cidade" placeholder="Sua cidade" autocomplete="address-level2" required />
+                <span class="error" data-error-for="cidade"></span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="endereco">Endereço <span class="req">*</span></label>
+              <input type="text" id="endereco" name="endereco" placeholder="Rua, avenida, praça..." autocomplete="address-line1" required />
+              <span class="error" data-error-for="endereco"></span>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="numero">Número <span class="req">*</span></label>
+                <input type="text" id="numero" name="numero" placeholder="123" inputmode="numeric" required />
+                <span class="error" data-error-for="numero"></span>
+              </div>
+              <div class="field">
+                <label for="complemento">Complemento <span class="opt">(opcional)</span></label>
+                <input type="text" id="complemento" name="complemento" placeholder="Apto, bloco, fundos" autocomplete="address-line2" />
+              </div>
+            </div>
+
+            <label class="consent">
+              <input type="checkbox" id="consent" name="consent" required />
+              <span>Autorizo o uso dos meus dados para receber comunicações do Kim Kataguiri, conforme a <a href="https://kimkataguiri.com.br/privacy-policy/" target="_blank" rel="noopener noreferrer">Política de Privacidade</a>.</span>
+            </label>
+            <span class="error" data-error-for="consent"></span>
+
+            <button type="submit" id="submit-btn" class="btn btn-gold btn-lg btn-block">Quero participar</button>
+            <p class="form-foot-note">Ao confirmar, você entra para o grupo que vai construir comigo os próximos passos.</p>
+          </form>
+
+          <!-- Painel de sucesso -->
+          <div class="success-panel" id="success-panel" hidden>
+            <div class="success-mark">
+              <svg viewBox="0 0 56 56" fill="none" aria-hidden="true">
+                <circle cx="28" cy="28" r="24" />
+                <path d="M17 29l8 8 15-16" fill="none" />
+              </svg>
+            </div>
+            <h3>Você está dentro!</h3>
+            <p>Seu cadastro foi confirmado. Em breve eu te mando, em primeira mão, as novidades sobre a próxima etapa.</p>
+            <p class="success-tease">O anúncio está chegando. Fique de olho no seu e-mail.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ CORAGEM / CONVICÇÃO ============================ -->
+  <section class="section conviction">
+    <div class="container media-row">
+      <div class="media-frame">
+        <img src="kim-inimigos.png" alt="Kim Kataguiri firme diante da pressão" />
+      </div>
+      <div class="media-copy">
+        <span class="eyebrow">Coragem</span>
+        <h2 class="section-title">Eu não <span class="gold">recuo</span></h2>
+        <p>
+          Já fui atacado de todos os lados por defender as minhas ideias e o seu direito de
+          viver em liberdade. Mesmo cercado, eu segui firme. É essa coragem que eu quero levar
+          para a próxima etapa, com você do meu lado.
+        </p>
+        <a href="#cadastro" class="btn btn-gold btn-lg">Quero participar</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ POR QUE PARTICIPAR ============================ -->
+  <section class="section why">
+    <div class="container media-row">
+      <div class="media-copy">
+        <h2 class="section-title">Por que o seu <span class="gold">endereço</span> importa</h2>
+        <p>
+          Toda grande virada começa de baixo para cima, com gente real espalhada por todo o país.
+          Saber de onde você é me ajuda a organizar a pré-campanha, levar a nossa mensagem aos
+          lugares certos e mostrar a força desse movimento onde ela realmente conta.
+        </p>
+        <p class="why-kicker">
+          Quanto mais cedo você entra, mais perto fica de cada decisão.
+        </p>
+        <p>
+          O seu cadastro coloca você no meu primeiro círculo de apoiadores, o grupo que recebe as
+          informações antes de todo mundo e que vai me ajudar a transformar uma ideia em realidade.
+        </p>
+        <a href="#cadastro" class="btn btn-gold btn-lg">Garantir meu lugar</a>
+      </div>
+      <div class="media-photo">
+        <img src="kim-obelisco.png" alt="Kim Kataguiri" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ VITÓRIAS ============================ -->
+  <section class="section wins">
+    <div class="container">
+      <h2 class="section-title center">Minha trajetória de <span class="gold">vitórias</span></h2>
+      <p class="section-sub">
+        Antes de qualquer anúncio, o meu trabalho já fala por si. Conheça parte do que eu já
+        entreguei ao Brasil.
+      </p>
+
+      <div class="win-grid">
+        <article class="win-card">
+          <span class="win-num">01</span>
+          <h3>Movimento nas ruas</h3>
+          <p>Ajudei a cofundar um dos maiores movimentos populares das últimas décadas e levei milhões de brasileiros às ruas em defesa do país.</p>
+        </article>
+
+        <article class="win-card">
+          <span class="win-num">02</span>
+          <h3>A voz de uma geração</h3>
+          <p>Fui um dos deputados mais jovens já eleitos e transformei a indignação de milhões de pessoas em representação firme dentro do Congresso.</p>
+        </article>
+
+        <article class="win-card">
+          <span class="win-num">03</span>
+          <h3>Menos imposto, mais liberdade</h3>
+          <p>Atuo todos os dias por redução de impostos, liberdade econômica e um Estado que respeita o bolso e as escolhas do brasileiro.</p>
+        </article>
+
+        <article class="win-card">
+          <span class="win-num">04</span>
+          <h3>Combate aos privilégios</h3>
+          <p>Fiscalizo o dinheiro público e enfrento de frente os privilégios e os vícios da velha política.</p>
+        </article>
+
+        <article class="win-card">
+          <span class="win-num">05</span>
+          <h3>Reeleito com força</h3>
+          <p>Fui reeleito com a confiança das urnas ainda maior, prova de que esse trabalho tem lastro popular de verdade.</p>
+        </article>
+
+        <article class="win-card">
+          <span class="win-num">06</span>
+          <h3>Sempre na linha de frente</h3>
+          <p>Dos debates mais difíceis às votações decisivas, estou presente onde as decisões que mudam o país são tomadas.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ CHAMADA FINAL ============================ -->
+  <section class="section closing">
+    <div class="hero-glow"></div>
+    <div class="container closing-inner">
+      <span class="eyebrow">Falta pouco</span>
+      <h2 class="closing-title">A próxima decisão depende de <span class="gold">cada um de nós</span></h2>
+      <p class="closing-sub">
+        O anúncio está logo ali. Garanta agora o seu lugar ao meu lado e seja parte dessa história
+        desde o começo.
+      </p>
+      <a href="#cadastro" class="btn btn-gold btn-lg">Quero participar</a>
+    </div>
+  </section>
+
+  <!-- ============================ RODAPÉ ============================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-brands">
+        <img src="logo-kim.png" alt="Kim Kataguiri" class="footer-kim" />
+        <span class="footer-chip logo-chip">
+          <img src="logo-missao.png" alt="Partido Missão" />
+        </span>
+      </div>
+      <p class="footer-event">Pré-campanha de Kim Kataguiri</p>
+      <p class="footer-legal">
+        Os seus dados são utilizados exclusivamente para comunicação sobre a minha pré-campanha,
+        de acordo com a <a href="https://kimkataguiri.com.br/privacy-policy/" target="_blank" rel="noopener noreferrer">Política de Privacidade</a>.
+      </p>
+      <p class="footer-copy">© 2026 · Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
